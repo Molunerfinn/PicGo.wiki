@@ -1,36 +1,3 @@
-## Menubar app
-在macOS系统下，PicGo会在顶部菜单栏出现图标，而不会在底部dock栏里出现图标：
+配置手册迁移到这里：
 
-![image](https://user-images.githubusercontent.com/12621342/34241955-d817d972-e653-11e7-8572-3a9b4f518269.png)
-
-**鼠标左键**点击将会出现上图的预览窗，预览窗里会显示最近5条上传的图片记录。单击图片可以自动复制图片链接地址到剪贴板。
-
-**鼠标右键**点击将会出现选项栏：
-
-![](https://user-images.githubusercontent.com/12621342/34242021-4e3e4546-e654-11e7-8d97-5c7ebbca8a8d.png)
-
-可以在此处打开详细窗口。并且在此处可以选择你想要上传图片的图床。默认是微博图床。
-
-### 拖拽上传
-
-> **注意！menubar图标的拖拽上传只支持macOS系统**
-
-对于mac用户来说，一个很方便简单的上传手段就是直接拖拽图片到顶部栏实现上传。
-
-![picgo-menubar](https://user-images.githubusercontent.com/12621342/34242310-b5056510-e655-11e7-8568-60ffd4f71910.gif)
-
-### 截图上传或者复制上传
-
-PicGo的menubar窗口里还支持复制到剪贴板里图片上传。
-**不过需要注意，剪贴板以及截图上传只支持png、jpg等格式静态图片，如果是个gif也会被转为png图片。**
-你只需截图、或者对某张图片执行了复制操作，你就会在menubar的窗口里看到待上传的图片：
-
-![image](https://user-images.githubusercontent.com/12621342/34242440-6f620116-e656-11e7-9595-b1cb5a33303b.png)
-
-此时只要在menubar窗口里点击一下这张图片就会执行上传操作了。是不是很方便！
-
-### 链接自动复制
-
-上传成功后的图片将会自动复制上传链接到你的剪贴板。如果你是多张图片上传的话，就会复制多个链接到你的剪贴板。你所需要做的只是上传图片然后直接粘贴到你需要粘贴的地方即可！
-
-默认的粘贴格式是Markdown格式。如果你需要换成比如URL格式的，需要到详细窗口里修改链接格式。
+https://picgo.github.io/PicGo-Doc/zh/guide/getting-started.html
